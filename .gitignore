@@ -27,3 +27,7 @@ yarn-error.log*
 
 # .env
 
+# Uploaded CV files (user data, not tracked)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
